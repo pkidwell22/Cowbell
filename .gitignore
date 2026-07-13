@@ -1,0 +1,13 @@
+# SwiftPM
+.build/
+.swiftpm/
+Package.resolved
+*.xcodeproj/
+DerivedData/
+
+# Staged app bundle
+dist/
+
+# OS cruft
+.DS_Store
+*.swp

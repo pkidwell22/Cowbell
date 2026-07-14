@@ -1,6 +1,6 @@
-# 🔔 Cowbell
+# Cowbell
 
-> *"I gotta have more cowbell!"* 🐮
+> *"I gotta have more cowbell!"* 
 
 A tiny macOS menu bar app + MCP server that rings a cowbell when your AI agent finishes a long-horizon task. Instead of silently completing a 40-minute build-and-deploy and hoping you notice, the agent rings the cowbell — you hear a sound, see a notification, and get a dock bounce.
 
@@ -37,7 +37,7 @@ cd Cowbell
 ./script/build_and_run.sh --verify # build, launch, and verify the process is alive
 ```
 
-This builds both targets with SwiftPM, stages a proper `Cowbell.app` bundle in `dist/` (with `LSUIElement=true` so it's menu-bar-only — no Dock icon), copies in the cowbell sound and Info.plist, and launches it. You should see a 🔔 bell icon in your menu bar.
+This builds both targets with SwiftPM, stages a proper `Cowbell.app` bundle in `dist/` (with `LSUIElement=true` so it's menu-bar-only — no Dock icon), copies in the cowbell sound and Info.plist, and launches it. You should see a bell icon in your menu bar.
 
 ### The cowbell sound
 
@@ -66,7 +66,7 @@ Then restart Hermes (`/reset` or relaunch). The tools appear as `mcp_cowbell_rin
 ```
 Agent: "I've finished deploying the staging build and all tests pass."
        → calls ring_cowbell(message: "Staging deployed, all tests pass", agent_name: "hermes")
-       → 🔔 ding! you hear the cowbell and see the notification
+       → ding! you hear the cowbell and see the notification
 ```
 
 ### Any MCP-compatible client
@@ -92,7 +92,7 @@ Ring a quick test bell — no parameters. Use it to verify the app is running an
 
 ## The menu bar app
 
-Click the 🔔 icon in your menu bar to see:
+Click the bell icon in your menu bar to see:
 
 - **Status line** — "Listening for rings…" or when it last rang.
 - **Test button** — ring a test bell right now.
@@ -128,4 +128,4 @@ If you just want to run the app from `.build/debug` without staging a bundle (us
 
 ## License
 
-MIT — ring it freely. 🐮🔔
+MIT — ring it freely. 
